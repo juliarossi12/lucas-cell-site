@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucas Cell – Assistência técnica de celular em Águas Lindas de Goiás</title>
+<meta name="description" content="Assistência técnica de iPhone e Android em Águas Lindas de Goiás: troca de tela, bateria, conector, câmera e reparo de placa. Celulares e acessórios. Aberto todos os dias.">
+<meta property="og:title" content="Lucas Cell – Assistência técnica de celular">
+<meta property="og:description" content="iPhone e Android: tela, bateria, conector, câmera e placa. Jardim Brasília, Águas Lindas de Goiás.">
+<meta property="og:image" content="img/loja.jpg">
+<meta name="theme-color" content="#07080A">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>html{scroll-behavior:smooth}</style>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#07080A}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.disp{font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-0.035em;line-height:1.02}
+.grad{background:linear-gradient(100deg,#7CFF6B 0%,#3DD62A 45%,#14B8A6 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.glass{background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.08);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;height:32px;padding:0 14px;border-radius:999px;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#3DD62A;background:rgba(61,214,42,.07);border:1px solid rgba(61,214,42,.3)}
+.eyebrow.lt{background:#07080A;border-color:#07080A}
+.dots{background-image:radial-gradient(rgba(255,255,255,.055) 1px,transparent 1px);background-size:22px 22px}
+.faq{transition:border-color .3s,background .3s}.faq:hover{border-color:rgba(61,214,42,.4)}
+.fab{transition:transform .25s ease}.fab:hover{transform:scale(1.08)}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(61,214,42,.55)}100%{box-shadow:0 0 0 18px rgba(61,214,42,0)}}
+.phone3d{transform:perspective(1400px) rotateY(-16deg) rotateX(4deg) rotateZ(3deg);transition:transform .6s cubic-bezier(.2,.8,.2,1)}.phone3d:hover{transform:perspective(1400px) rotateY(-6deg) rotateX(2deg) rotateZ(1deg)}
+.dot{width:7px;height:7px;border-radius:50%;background:#3DD62A;box-shadow:0 0 0 4px rgba(61,214,42,.18);animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(61,214,42,0)}}
+.card{transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .35s,background .35s,box-shadow .35s}
+.card:hover{transform:translateY(-6px);border-color:rgba(61,214,42,.45);background:rgba(61,214,42,.05);box-shadow:0 24px 60px -20px rgba(61,214,42,.35)}
+.ico{transition:transform .4s cubic-bezier(.2,.8,.2,1),background .3s,color .3s,box-shadow .3s}
+.card:hover .ico{transform:translateY(-10px) rotate(-4deg);background:#3DD62A;color:#07080A;box-shadow:0 14px 30px -8px rgba(61,214,42,.7)}
+.arr{transition:transform .25s ease}
+a:hover .arr{transform:translate(3px,-3px)}
+.btn{transition:transform .25s ease,box-shadow .25s ease,background .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn-main{background:#3DD62A;color:#07080A;box-shadow:0 10px 30px -8px rgba(61,214,42,.6),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn-main:hover{box-shadow:0 16px 40px -8px rgba(61,214,42,.8),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn-ghost{border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.03)}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+.nav a.lk{transition:color .2s}.nav a.lk:hover{color:#FFFFFF}
+.chip{transition:transform .2s ease,background .2s,border-color .2s}.chip:hover{transform:translateY(-2px)}
+.ph{transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.phw:hover .ph{transform:scale(1.04)}
+.step{transition:border-color .3s,transform .3s}.step:hover{border-color:rgba(61,214,42,.5);transform:translateY(-4px)}
+@keyframes up{from{opacity:0;transform:translateY(24px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+.in{animation:up .9s cubic-bezier(.2,.8,.2,1) both}
+.d1{animation-delay:.1s}.d2{animation-delay:.2s}.d3{animation-delay:.3s}.d4{animation-delay:.45s}
+@keyframes pop{from{opacity:0;transform:translateY(-8px) scale(.98)}to{opacity:1;transform:none}}
+.pop{animation:pop .35s cubic-bezier(.2,.8,.2,1) both}
+.navb{transition:background .2s,color .2s}.navb:hover{color:#FFFFFF!important;background:rgba(255,255,255,.06)}
+@keyframes float{50%{transform:translateY(-10px)}}
+.float{animation:float 5s ease-in-out infinite}
+@keyframes marq{to{transform:translateX(-50%)}}
+.marq{display:flex;width:max-content;animation:marq 32s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (max-width:820px){.wrap{padding:0 20px}.hide-sm{display:none!important}
+.hb{grid-template-columns:1fr 1fr!important}.hbc{display:contents!important}.hbp{grid-column:1/-1;order:-1;min-height:320px!important}
+.rs2,.cs2{grid-row:auto!important;grid-column:auto!important}
+.phone3d{transform:none!important}
+[style*="padding-top: 120px"],[style*="padding-top: 110px"]{padding-top:72px!important}
+[style*="padding-bottom: 120px"],[style*="padding-bottom: 110px"]{padding-bottom:72px!important}
+#inicio .wrap{padding-top:48px!important;padding-bottom:56px!important;gap:40px!important}
+#como-funciona .wrap{padding-top:96px!important}
+[style*="padding: 48px"]{padding:26px!important}[style*="padding: 40px"]{padding:26px!important}
+.disp{letter-spacing:-0.03em}
+h1.disp{font-size:44px!important}
+.nav{padding:0 8px 0 10px!important;height:60px!important}
+.fab{width:56px!important;height:56px!important}
+}
+</style>
+
+</head>
+<body>
+<div class="dots" style="font-family: Inter, system-ui, sans-serif; color: #E9EEEA; background-color: #07080A; min-width: 0; position: relative; overflow: clip">
+<!-- botão flutuante WhatsApp -->
+<div style="position: sticky; top: calc(100vh - 92px); height: 0; z-index: 30; display: flex; justify-content: flex-end; padding-right: 28px; pointer-events: none"><a class="fab" href="https://wa.me/5561982877298" aria-label="Falar no WhatsApp" style="pointer-events: auto; width: 64px; height: 64px; border-radius: 50%; background: #3DD62A; color: #07080A; display: flex; align-items: center; justify-content: center; animation: ring 2s ease-out infinite; box-shadow: 0 12px 30px -6px rgba(61,214,42,.6)"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.4-.3z"/></svg></a></div>
+
+<!-- brilhos de fundo -->
+<div style="position: absolute; top: -260px; left: 50%; width: 1100px; height: 700px; margin-left: -550px; background: radial-gradient(closest-side, rgba(61,214,42,.22), rgba(61,214,42,0)); pointer-events: none"></div>
+<div style="position: absolute; top: 0; left: 0; right: 0; height: 900px; background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px); background-size: 64px 64px; -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, #000 30%, transparent 75%); mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, #000 30%, transparent 75%); pointer-events: none"></div>
+
+<!-- TOPO -->
+<header style="position: sticky; top: 0; z-index: 20; padding-top: 16px">
+<div class="wrap">
+<div class="glass nav" style="display: flex; align-items: center; justify-content: space-between; gap: 20px; height: 68px; padding: 0 10px 0 16px; border-radius: 999px; background: rgba(12,14,13,.65)">
+<a href="#inicio" style="display: flex; align-items: center; gap: 10px">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="56" height="56" style="display:block;flex:none" aria-label="Logo Lucas Cell" role="img"><defs><radialGradient id="bgH" cx="50%" cy="42%" r="60%"><stop offset="0" stop-color="#0E1A10"/><stop offset="1" stop-color="#050606"/></radialGradient><filter id="glowH" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><linearGradient id="swH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3DD62A" stop-opacity="0"/><stop offset=".6" stop-color="#7CFF6B" stop-opacity=".9"/><stop offset="1" stop-color="#3DD62A" stop-opacity="0"/></linearGradient><clipPath id="clH"><circle cx="100" cy="100" r="86"/></clipPath></defs><circle cx="100" cy="100" r="97" fill="#1B1E1C"/><circle cx="100" cy="100" r="93" fill="url(#bgH)"/><g clip-path="url(#clH)" opacity=".9"><path d="M30 168 C 90 150, 140 120, 178 52" fill="none" stroke="url(#swH)" stroke-width="2.2" filter="url(#glowH)"/><path d="M44 178 C 100 160, 150 130, 186 74" fill="none" stroke="url(#swH)" stroke-width="1.2" opacity=".6"/><path d="M120 40 L 150 22" stroke="#7CFF6B" stroke-width="1.4" opacity=".7" filter="url(#glowH)"/></g><circle cx="100" cy="100" r="86" fill="none" stroke="#3DD62A" stroke-width="4.5" filter="url(#glowH)"/><circle cx="100" cy="100" r="86" fill="none" stroke="#B6FFA8" stroke-width="1.2" opacity=".8"/><g filter="url(#glowH)" fill="none" stroke="#3DD62A" stroke-linejoin="round"><rect x="29" y="66" width="34" height="64" rx="7" stroke-width="5" fill="#020302"/><rect x="36" y="75" width="20" height="44" rx="3" stroke-width="1.8"/><path d="M42 124.5h8" stroke-width="2.4" stroke-linecap="round"/></g><g filter="url(#glowH)"><path d="M67 64h17v50h18v16H67z" fill="#3DD62A"/></g><text x="87" y="99" font-family="Manrope, Arial Black, Arial, sans-serif" font-weight="800" font-size="27" fill="#3DD62A" filter="url(#glowH)">UCAS</text><text x="106" y="130" font-family="Manrope, Arial Black, Arial, sans-serif" font-weight="800" font-size="19" fill="#FFFFFF">CELL</text></svg>
+<span style="font-family: Manrope, sans-serif; font-weight: 800; font-size: 17px; letter-spacing: -0.01em; color: #FFFFFF">Lucas Cell</span>
+</a>
+<nav class="hide-sm" style="display: flex; gap: 6px; font-size: 14px" data-region="nav"></nav>
+<a class="btn btn-main" href="https://wa.me/5561982877298" style="display: flex; align-items: center; gap: 8px; height: 48px; padding: 0 20px; border-radius: 999px; font-size: 14px; font-weight: 600">WhatsApp
+<svg class="arr" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></a>
+</div>
+<div style="position: relative; height: 0" data-region="panel"></div>
+</div>
+</header>
+
+<!-- HERO -->
+<section id="inicio" style="position: relative">
+<div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 64px; padding-top: 96px; padding-bottom: 88px">
+<div style="flex: 1 1 540px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<span class="eyebrow in"><span class="dot"></span>Aberto todos os dias · Águas Lindas de Goiás</span>
+<h1 class="disp in d1" style="margin: 0; font-size: clamp(48px, 6.6vw, 92px); color: #FFFFFF">Seu celular<br>de volta, <span class="grad">como novo.</span></h1>
+<p class="in d2" style="margin: 0; max-width: 520px; font-size: 18px; line-height: 1.65; color: #9AA59D">Assistência técnica especializada em iPhone e Android. Tela, bateria, conector, câmera e placa — com diagnóstico honesto, peças de qualidade e teste completo antes da entrega.</p>
+<div class="in d3" style="display: flex; flex-wrap: wrap; gap: 12px">
+<a class="btn btn-main" href="#orcamento" style="display: flex; align-items: center; gap: 10px; height: 56px; padding: 0 28px; border-radius: 999px; font-weight: 600; font-size: 15px">Fazer orçamento
+<svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></a>
+<a class="btn btn-ghost" href="#onde-estamos" style="display: flex; align-items: center; height: 56px; padding: 0 26px; border-radius: 999px; color: #FFFFFF; font-weight: 600; font-size: 15px">Como chegar</a>
+</div>
+<div class="in d4 hide-sm" style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 12px">
+<div class="glass" style="border-radius: 18px; padding: 16px 20px; min-width: 130px"><p class="disp" style="margin: 0; font-size: 28px; color: #FFFFFF">5,0<span style="color: #3DD62A"> ★</span></p><p style="margin: 6px 0 0; font-size: 13px; color: #8A958D">60 avaliações Google</p></div>
+<div class="glass" style="border-radius: 18px; padding: 16px 20px; min-width: 130px"><p class="disp" style="margin: 0; font-size: 28px; color: #FFFFFF">7/7</p><p style="margin: 6px 0 0; font-size: 13px; color: #8A958D">Domingo a domingo</p></div>
+<div class="glass" style="border-radius: 18px; padding: 16px 20px; min-width: 130px"><p class="disp" style="margin: 0; font-size: 28px; color: #FFFFFF">iOS + Android</p><p style="margin: 6px 0 0; font-size: 13px; color: #8A958D">Todas as marcas</p></div>
+</div>
+</div>
+<div class="in d2" style="flex: 1 1 460px; min-width: 0; position: relative">
+<div style="position: absolute; inset: -30px; background: radial-gradient(closest-side, rgba(61,214,42,.3), transparent); filter: blur(30px); pointer-events: none"></div>
+<div class="hb" style="position: relative; display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 14px">
+<div class="hbc" style="display: flex; flex-direction: column; gap: 14px">
+<div class="glass card" style="flex: 1; border-radius: 24px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px; background: rgba(14,17,15,.8)">
+<p style="margin: 0; font-size: 14px; line-height: 1.45; color: #CFD7D1">Nota máxima de quem já consertou com a gente</p>
+<svg viewBox="0 0 120 44" width="100%" height="44" fill="none" aria-hidden="true"><path d="M2 40 L22 32 L38 35 L58 22 L76 26 L96 10 L118 4" stroke="#3DD62A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M110 4h8v8" stroke="#3DD62A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div><p class="disp" style="margin: 0; font-size: 34px; color: #FFFFFF">5,0</p><p style="margin: 4px 0 0; color: #3DD62A; letter-spacing: 3px; font-size: 14px">★★★★★</p></div>
+</div>
+<div class="card" style="flex: 1; border-radius: 24px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 14px; background: #F2F4F1; color: #07080A; border: 1px solid transparent">
+<div style="display: flex">
+<span style="width: 36px; height: 36px; border-radius: 50%; background: #07080A; color: #3DD62A; display: flex; align-items: center; justify-content: center; border: 2px solid #F2F4F1"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/></svg></span>
+<span style="width: 36px; height: 36px; margin-left: -10px; border-radius: 50%; background: #3DD62A; color: #07080A; display: flex; align-items: center; justify-content: center; border: 2px solid #F2F4F1"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M13 2L4.5 13.5H11L10 22l8.5-11.5H12z"/></svg></span>
+<span style="width: 36px; height: 36px; margin-left: -10px; border-radius: 50%; background: #1B1F1C; color: #FFFFFF; display: flex; align-items: center; justify-content: center; border: 2px solid #F2F4F1"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></span>
+</div>
+<div><p class="disp" style="margin: 0; font-size: 34px; color: #1FA314">7/7</p><p style="margin: 4px 0 0; font-size: 13px; line-height: 1.4; color: #3B423D">Aberto todos os dias, inclusive domingo</p></div>
+</div>
+</div>
+<div class="phw hbp" style="position: relative; border-radius: 28px; overflow: hidden; border: 1px solid rgba(255,255,255,.12); box-shadow: 0 40px 80px -20px rgba(0,0,0,.7); min-height: 480px">
+<img class="ph" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block; object-fit: cover" src="img/loja.jpg">
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg, transparent 55%, rgba(7,8,10,.8)); pointer-events: none"></div>
+<div class="glass" style="position: absolute; left: 14px; right: 14px; bottom: 14px; border-radius: 16px; padding: 12px 14px; display: flex; align-items: center; gap: 10px; background: rgba(14,17,15,.7); font-size: 13px; font-weight: 600; color: #FFFFFF"><span class="dot"></span>Teste completo antes da entrega</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FAIXA -->
+<div style="border-top: 1px solid rgba(255,255,255,.07); border-bottom: 1px solid rgba(255,255,255,.07); background: rgba(255,255,255,.02); overflow: hidden; padding: 22px 0">
+<div class="marq" style="gap: 0; font-family: Manrope, sans-serif; font-weight: 700; font-size: 20px; color: #5E6A61; white-space: nowrap">
+<span style="display: flex; gap: 48px; padding-right: 48px"><span>Troca de tela</span><span style="color: #3DD62A">✦</span><span>Bateria</span><span style="color: #3DD62A">✦</span><span>Conector de carga</span><span style="color: #3DD62A">✦</span><span>Câmera</span><span style="color: #3DD62A">✦</span><span>Reparo de placa</span><span style="color: #3DD62A">✦</span><span>Celulares seminovos</span><span style="color: #3DD62A">✦</span><span>Acessórios</span><span style="color: #3DD62A">✦</span></span>
+<span style="display: flex; gap: 48px; padding-right: 48px"><span>Troca de tela</span><span style="color: #3DD62A">✦</span><span>Bateria</span><span style="color: #3DD62A">✦</span><span>Conector de carga</span><span style="color: #3DD62A">✦</span><span>Câmera</span><span style="color: #3DD62A">✦</span><span>Reparo de placa</span><span style="color: #3DD62A">✦</span><span>Celulares seminovos</span><span style="color: #3DD62A">✦</span><span>Acessórios</span><span style="color: #3DD62A">✦</span></span>
+</div>
+</div>
+
+<!-- SERVIÇOS -->
+<section id="assistencia" style="position: relative">
+<div class="wrap" style="padding-top: 120px; padding-bottom: 64px; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-end; justify-content: space-between">
+<div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 18px; align-items: flex-start">
+<span class="eyebrow">Serviços</span>
+<h2 class="disp" style="margin: 0; font-size: clamp(38px, 4.8vw, 64px); color: #FFFFFF">O que aconteceu com <span class="grad">o seu celular?</span></h2>
+</div>
+<p style="flex: 1 1 340px; margin: 0; font-size: 17px; line-height: 1.65; color: #8A958D">Os defeitos que mais atendemos, os sinais de cada um e como resolvemos. Clique num card para ver dicas e pedir orçamento.</p>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 16px; align-items: start" data-region="services"></div>
+</div>
+</section>
+
+<!-- ORÇAMENTO -->
+<section id="orcamento">
+<div class="wrap" style="padding-top: 24px; padding-bottom: 120px">
+<div style="position: relative; border-radius: 32px; padding: 48px; overflow: hidden; border: 1px solid rgba(61,214,42,.25); background: linear-gradient(135deg, rgba(61,214,42,.14), rgba(20,184,166,.06) 50%, rgba(255,255,255,.02)); display: flex; flex-wrap: wrap; gap: 48px">
+<div style="position: absolute; right: -120px; top: -160px; width: 420px; height: 420px; border-radius: 50%; background: radial-gradient(closest-side, rgba(61,214,42,.35), transparent); pointer-events: none"></div>
+<div style="position: relative; flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px; align-items: flex-start">
+<span class="eyebrow">Orçamento rápido</span>
+<h3 class="disp" style="margin: 0; font-size: 42px; color: #FFFFFF">Orçamento em<br><span class="grad">2 cliques.</span></h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.65; color: #9AA59D">Escolha o aparelho e o problema. A mensagem já vai pronta para o nosso WhatsApp.</p>
+</div>
+<div style="position: relative; flex: 1 1 540px; min-width: 0; display: flex; flex-direction: column; gap: 18px" data-region="orc"></div>
+</div>
+</div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="como-funciona" style="position: relative; background: #F2F4F1; color: #07080A">
+<div style="position: absolute; top: 0; left: 50%; width: 620px; max-width: 70%; height: 64px; transform: translateX(-50%); background: #07080A; clip-path: polygon(0 0, 100% 0, 90% 100%, 10% 100%); border-radius: 0 0 24px 24px"></div>
+<div class="wrap" style="padding-top: 140px; padding-bottom: 120px; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between; align-items: flex-end">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 18px; align-items: flex-start">
+<span class="eyebrow lt">Como funciona</span>
+<h2 class="disp" style="margin: 0; font-size: clamp(36px, 4.5vw, 58px); color: #07080A">Simples, rápido e <span style="color: #1FA314">transparente.</span></h2>
+</div>
+<p style="flex: 1 1 320px; margin: 0; padding-left: 18px; border-left: 3px solid #3DD62A; font-size: 16px; line-height: 1.65; color: #4A524C">Do primeiro contato até o celular pronto, você sabe o valor e o prazo antes de qualquer serviço.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+<div class="step" style="position: relative; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 12px; background: #FFFFFF; border: 1px solid #E1E6E0"><span style="width: 52px; height: 52px; border-radius: 16px; background: #07080A; color: #3DD62A; display: flex; align-items: center; justify-content: center; font-family: Manrope, sans-serif; font-weight: 800; font-size: 18px">01</span><h3 style="margin: 8px 0 0; font-family: Manrope, sans-serif; font-size: 20px; font-weight: 800">Fale com a gente</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A524C">Conte pelo WhatsApp qual é o aparelho e o que está acontecendo.</p></div>
+<div class="step" style="position: relative; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 12px; background: #FFFFFF; border: 1px solid #E1E6E0"><span style="width: 52px; height: 52px; border-radius: 16px; background: #07080A; color: #3DD62A; display: flex; align-items: center; justify-content: center; font-family: Manrope, sans-serif; font-weight: 800; font-size: 18px">02</span><h3 style="margin: 8px 0 0; font-family: Manrope, sans-serif; font-size: 20px; font-weight: 800">Avaliação na loja</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A524C">Traga o celular para o técnico avaliar e identificar o defeito.</p></div>
+<div class="step" style="position: relative; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 12px; background: #FFFFFF; border: 1px solid #E1E6E0"><span style="width: 52px; height: 52px; border-radius: 16px; background: #07080A; color: #3DD62A; display: flex; align-items: center; justify-content: center; font-family: Manrope, sans-serif; font-weight: 800; font-size: 18px">03</span><h3 style="margin: 8px 0 0; font-family: Manrope, sans-serif; font-size: 20px; font-weight: 800">Orçamento claro</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A524C">Você recebe valor e prazo e decide se quer fazer o serviço.</p></div>
+<div class="step" style="position: relative; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 12px; background: #07080A; color: #FFFFFF; border: 1px solid #07080A"><span style="width: 52px; height: 52px; border-radius: 16px; background: #3DD62A; color: #07080A; display: flex; align-items: center; justify-content: center; font-family: Manrope, sans-serif; font-weight: 800; font-size: 18px">04</span><h3 style="margin: 8px 0 0; font-family: Manrope, sans-serif; font-size: 20px; font-weight: 800">Celular pronto</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #9AA59D">Testamos tudo antes da entrega. Garantia de [PRAZO DA GARANTIA] no serviço.</p></div>
+</div>
+</div>
+<div style="position: absolute; bottom: 0; left: 50%; width: 620px; max-width: 70%; height: 64px; transform: translateX(-50%); background: #07080A; clip-path: polygon(10% 0, 90% 0, 100% 100%, 0 100%); border-radius: 24px 24px 0 0"></div>
+</section>
+
+<!-- A LOJA (bento) -->
+<section id="loja">
+<div class="wrap" style="padding-top: 120px; padding-bottom: 120px; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between; align-items: flex-end">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 18px; align-items: flex-start">
+<span class="eyebrow">A loja</span>
+<h2 class="disp" style="margin: 0; font-size: clamp(36px, 4.5vw, 58px); color: #FFFFFF">Tudo para o seu celular, <span class="grad">num só lugar.</span></h2>
+</div>
+<p style="margin: 0; flex: 1 1 320px; font-size: 17px; line-height: 1.65; color: #8A958D">Precisa trocar de aparelho ou de um acessório? Também resolvemos na loja.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px">
+<div class="card rs2" style="grid-row: span 2; border-radius: 24px; padding: 36px; display: flex; flex-direction: column; justify-content: space-between; gap: 40px; background: linear-gradient(160deg, #3DD62A, #1FA314); color: #07080A; border: 1px solid transparent">
+<span class="ico" style="width: 56px; height: 56px; border-radius: 18px; background: rgba(7,8,10,.12); color: #07080A; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"></path></svg></span>
+<div><h3 class="disp" style="margin: 0 0 12px; font-size: 34px">Assistência técnica</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: rgba(7,8,10,.75)">Reparo de iPhone e Android: tela, bateria, conector, câmera e placa — com teste completo antes de devolver.</p></div>
+</div>
+<div class="card glass" style="border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<span class="ico" style="width: 52px; height: 52px; border-radius: 16px; background: rgba(61,214,42,.12); color: #3DD62A; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(61,214,42,.25)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"></rect><path d="M11 18h2"></path></svg></span>
+<h3 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 22px; color: #FFFFFF">Celulares novos e seminovos</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #8A958D">Aparelhos para todos os bolsos. Consulte os modelos disponíveis pelo WhatsApp.</p></div>
+<div class="card glass" style="border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<span class="ico" style="width: 52px; height: 52px; border-radius: 16px; background: rgba(61,214,42,.12); color: #3DD62A; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(61,214,42,.25)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14v-2a9 9 0 0 1 18 0v2"></path><rect x="3" y="14" width="5" height="7" rx="2"></rect><rect x="16" y="14" width="5" height="7" rx="2"></rect></svg></span>
+<h3 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 22px; color: #FFFFFF">Acessórios e eletrônicos</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #8A958D">Capas, películas, carregadores, cabos, fones e mais.</p></div>
+<div class="card glass cs2" style="grid-column: span 2; border-radius: 24px; padding: 28px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<div style="display: flex; align-items: center; gap: 18px"><span class="disp" style="font-size: 56px; color: #FFFFFF">5,0</span><div><p style="margin: 0; color: #3DD62A; font-size: 18px; letter-spacing: 3px">★★★★★</p><p style="margin: 4px 0 0; font-size: 14px; color: #8A958D">60 avaliações no Google</p></div></div>
+<p class="disp" style="margin: 0; font-size: 26px; color: #FFFFFF">Quem conhece, <span class="grad">recomenda.</span></p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- WHATSAPP -->
+<section id="whatsapp" style="border-top: 1px solid rgba(255,255,255,.07); position: relative">
+<div style="position: absolute; right: 10%; top: 20%; width: 520px; height: 520px; background: radial-gradient(closest-side, rgba(61,214,42,.22), transparent); pointer-events: none"></div>
+<div class="wrap" style="position: relative; padding-top: 110px; padding-bottom: 110px; display: flex; flex-wrap: wrap; align-items: center; gap: 64px">
+<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 20px; align-items: flex-start">
+<span class="eyebrow">Atendimento no WhatsApp</span>
+<h2 class="disp" style="margin: 0; font-size: clamp(36px, 4.5vw, 58px); color: #FFFFFF">Mande uma mensagem e <span class="grad">resolva sem enrolação.</span></h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #9AA59D">Conte o modelo do celular e o defeito. A gente responde com as orientações e você já chega na loja sabendo o que fazer.</p>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; gap: 10px; align-items: center; font-size: 15px; color: #CFD7D1"><span style="width: 22px; height: 22px; border-radius: 50%; background: rgba(61,214,42,.15); color: #3DD62A; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700">✓</span>Orçamento antes de qualquer serviço</div>
+<div style="display: flex; gap: 10px; align-items: center; font-size: 15px; color: #CFD7D1"><span style="width: 22px; height: 22px; border-radius: 50%; background: rgba(61,214,42,.15); color: #3DD62A; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700">✓</span>Consulta de celulares e acessórios disponíveis</div>
+<div style="display: flex; gap: 10px; align-items: center; font-size: 15px; color: #CFD7D1"><span style="width: 22px; height: 22px; border-radius: 50%; background: rgba(61,214,42,.15); color: #3DD62A; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700">✓</span>Atendimento todos os dias da semana</div>
+</div>
+<a class="btn btn-main" href="https://wa.me/5561982877298" style="margin-top: 8px; display: flex; align-items: center; gap: 10px; height: 56px; padding: 0 28px; border-radius: 999px; font-weight: 600; font-size: 15px">Chamar no WhatsApp
+<svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></a>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: flex; justify-content: center">
+<div class="phone3d" style="width: 300px; border-radius: 46px; padding: 12px; background: linear-gradient(145deg, #2A2F2C, #0E100F); box-shadow: 30px 40px 80px -20px rgba(0,0,0,.8), inset 0 0 0 1px rgba(255,255,255,.12)">
+<div style="border-radius: 36px; overflow: hidden; background: #0B141A; height: 580px; display: flex; flex-direction: column">
+<div style="display: flex; align-items: center; gap: 10px; padding: 34px 16px 14px; background: #1F2C33">
+<span style="width: 36px; height: 36px; border-radius: 50%; overflow: hidden; flex: none; background: #050606"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="36" height="36" style="display:block"><defs><radialGradient id="bgW" cx="50%" cy="42%" r="60%"><stop offset="0" stop-color="#0E1A10"/><stop offset="1" stop-color="#050606"/></radialGradient><filter id="glowW" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><linearGradient id="swW" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3DD62A" stop-opacity="0"/><stop offset=".6" stop-color="#7CFF6B" stop-opacity=".9"/><stop offset="1" stop-color="#3DD62A" stop-opacity="0"/></linearGradient><clipPath id="clW"><circle cx="100" cy="100" r="86"/></clipPath></defs><circle cx="100" cy="100" r="97" fill="#1B1E1C"/><circle cx="100" cy="100" r="93" fill="url(#bgW)"/><g clip-path="url(#clW)" opacity=".9"><path d="M30 168 C 90 150, 140 120, 178 52" fill="none" stroke="url(#swW)" stroke-width="2.2" filter="url(#glowW)"/><path d="M44 178 C 100 160, 150 130, 186 74" fill="none" stroke="url(#swW)" stroke-width="1.2" opacity=".6"/><path d="M120 40 L 150 22" stroke="#7CFF6B" stroke-width="1.4" opacity=".7" filter="url(#glowW)"/></g><circle cx="100" cy="100" r="86" fill="none" stroke="#3DD62A" stroke-width="4.5" filter="url(#glowW)"/><circle cx="100" cy="100" r="86" fill="none" stroke="#B6FFA8" stroke-width="1.2" opacity=".8"/><g filter="url(#glowW)" fill="none" stroke="#3DD62A" stroke-linejoin="round"><rect x="29" y="66" width="34" height="64" rx="7" stroke-width="5" fill="#020302"/><rect x="36" y="75" width="20" height="44" rx="3" stroke-width="1.8"/><path d="M42 124.5h8" stroke-width="2.4" stroke-linecap="round"/></g><g filter="url(#glowW)"><path d="M67 64h17v50h18v16H67z" fill="#3DD62A"/></g><text x="87" y="99" font-family="Manrope, Arial Black, Arial, sans-serif" font-weight="800" font-size="27" fill="#3DD62A" filter="url(#glowW)">UCAS</text><text x="106" y="130" font-family="Manrope, Arial Black, Arial, sans-serif" font-weight="800" font-size="19" fill="#FFFFFF">CELL</text></svg></span>
+<div><p style="margin: 0; font-size: 14px; font-weight: 600; color: #E9EDEF">Lucas Cell</p><p style="margin: 2px 0 0; font-size: 11px; color: #8696A0">online</p></div>
+</div>
+<div style="flex: 1; padding: 16px 12px; display: flex; flex-direction: column; gap: 8px; background: #0B141A; font-size: 13px; line-height: 1.45">
+<div style="align-self: center; font-size: 11px; color: #8696A0; background: #182229; padding: 4px 10px; border-radius: 8px; margin-bottom: 4px">Exemplo de conversa</div>
+<div style="align-self: flex-end; max-width: 78%; background: #005C4B; color: #E9EDEF; padding: 8px 10px; border-radius: 10px 10px 2px 10px">Oi! Minha tela trincou, é um iPhone. Vocês trocam?</div>
+<div style="align-self: flex-start; max-width: 80%; background: #202C33; color: #E9EDEF; padding: 8px 10px; border-radius: 10px 10px 10px 2px">Oi! Trocamos sim 😊 Me fala o modelo do iPhone que eu já te passo o orçamento.</div>
+<div style="align-self: flex-end; max-width: 78%; background: #005C4B; color: #E9EDEF; padding: 8px 10px; border-radius: 10px 10px 2px 10px">É o 13. O touch ainda funciona.</div>
+<div style="align-self: flex-start; max-width: 80%; background: #202C33; color: #E9EDEF; padding: 8px 10px; border-radius: 10px 10px 10px 2px">Perfeito! Pode trazer na loja que a gente avalia e testa tudo antes de entregar.</div>
+</div>
+<div style="display: flex; align-items: center; gap: 8px; padding: 10px 12px 18px; background: #0B141A">
+<div style="flex: 1; height: 38px; border-radius: 999px; background: #202C33; color: #8696A0; font-size: 13px; display: flex; align-items: center; padding: 0 14px">Mensagem</div>
+<span style="width: 38px; height: 38px; border-radius: 50%; background: #3DD62A; color: #07080A; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20l18-8L3 4v6l12 2-12 2z"/></svg></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="duvidas" style="border-top: 1px solid rgba(255,255,255,.07)">
+<div class="wrap" style="padding-top: 110px; padding-bottom: 40px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 18px; align-items: flex-start">
+<span class="eyebrow">Dúvidas frequentes</span>
+<h2 class="disp" style="margin: 0; font-size: clamp(36px, 4.2vw, 52px); color: #FFFFFF">Perguntas <span class="grad">que a gente mais recebe.</span></h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.65; color: #8A958D">Não achou sua dúvida? Chama no WhatsApp que a gente responde.</p>
+</div>
+<div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 12px" data-region="faq"></div>
+</div>
+</section>
+
+<!-- ONDE ESTAMOS -->
+<section id="onde-estamos" style="border-top: 1px solid rgba(255,255,255,.07)">
+<div class="wrap" style="padding-top: 120px; padding-bottom: 120px; display: flex; flex-wrap: wrap; gap: 16px; align-items: stretch">
+<div class="glass" style="flex: 1 1 380px; min-width: 0; border-radius: 28px; padding: 40px; display: flex; flex-direction: column; gap: 22px; align-items: flex-start">
+<span class="eyebrow">Onde estamos</span>
+<h2 class="disp" style="margin: 0; font-size: clamp(36px, 4.2vw, 52px); color: #FFFFFF">Passa aqui <span class="grad">na loja.</span></h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #CFD7D1">Rua da Milena Presentes, Qd. 27, Lt. 15<br>Jardim Brasília, Águas Lindas de Goiás – GO<br><span style="color: #8A958D">CEP 72915-039</span></p>
+<div style="width: 100%; display: flex; flex-direction: column; gap: 0; border-top: 1px solid rgba(255,255,255,.08)">
+<div style="display: flex; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,.08); font-size: 15px; color: #CFD7D1"><span>Segunda a sábado</span><strong style="color: #FFFFFF">8h às 18h</strong></div>
+<div style="display: flex; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,.08); font-size: 15px; color: #CFD7D1"><span>Domingo</span><strong style="color: #FFFFFF">8h30 às 13h</strong></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto">
+<a class="btn btn-main" href="https://www.google.com/maps/search/?api=1&amp;query=Lucas%20Cell%20Rua%20da%20Milena%20Presentes%20Qd.%2027%20Lt.%2015%20Jardim%20Bras%C3%ADlia%20%C3%81guas%20Lindas%20de%20Goi%C3%A1s" style="display: flex; align-items: center; gap: 8px; height: 52px; padding: 0 24px; border-radius: 999px; font-weight: 600; font-size: 15px">Abrir no mapa
+<svg class="arr" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></a>
+<a class="btn btn-ghost" href="https://wa.me/5561982877298" style="display: flex; align-items: center; height: 52px; padding: 0 24px; border-radius: 999px; color: #FFFFFF; font-weight: 600; font-size: 15px">(61) 98287-7298</a>
+</div>
+</div>
+<div class="phw" style="flex: 1 1 380px; min-width: 0; position: relative; border-radius: 28px; overflow: hidden; border: 1px solid rgba(255,255,255,.1); min-height: 520px">
+<img class="ph" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block; object-fit: cover" src="img/fachada.jpg">
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg, transparent 50%, rgba(7,8,10,.85)); pointer-events: none"></div>
+<div class="glass" style="position: absolute; left: 20px; right: 20px; bottom: 20px; border-radius: 18px; padding: 16px 20px; display: flex; align-items: center; gap: 12px; background: rgba(14,17,15,.7)"><span class="dot"></span><span style="font-size: 14px; color: #FFFFFF; font-weight: 600">Jardim Brasília · Águas Lindas de Goiás</span></div>
+</div>
+</div>
+</section>
+
+<!-- RODAPÉ -->
+<footer style="position: relative; border-top: 1px solid rgba(255,255,255,.07)">
+<div style="position: absolute; bottom: -300px; left: 50%; width: 1000px; height: 600px; margin-left: -500px; background: radial-gradient(closest-side, rgba(61,214,42,.25), transparent); pointer-events: none"></div>
+<div class="wrap" style="position: relative; padding-top: 120px; padding-bottom: 40px; display: flex; flex-direction: column; gap: 72px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 28px">
+<div class="float" style="position: relative; filter: drop-shadow(0 0 40px rgba(61,214,42,.45))"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" style="display:block;flex:none" aria-label="Logo Lucas Cell" role="img"><defs><radialGradient id="bgB" cx="50%" cy="42%" r="60%"><stop offset="0" stop-color="#0E1A10"/><stop offset="1" stop-color="#050606"/></radialGradient><filter id="glowB" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><linearGradient id="swB" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3DD62A" stop-opacity="0"/><stop offset=".6" stop-color="#7CFF6B" stop-opacity=".9"/><stop offset="1" stop-color="#3DD62A" stop-opacity="0"/></linearGradient><clipPath id="clB"><circle cx="100" cy="100" r="86"/></clipPath></defs><circle cx="100" cy="100" r="97" fill="#1B1E1C"/><circle cx="100" cy="100" r="93" fill="url(#bgB)"/><g clip-path="url(#clB)" opacity=".9"><path d="M30 168 C 90 150, 140 120, 178 52" fill="none" stroke="url(#swB)" stroke-width="2.2" filter="url(#glowB)"/><path d="M44 178 C 100 160, 150 130, 186 74" fill="none" stroke="url(#swB)" stroke-width="1.2" opacity=".6"/><path d="M120 40 L 150 22" stroke="#7CFF6B" stroke-width="1.4" opacity=".7" filter="url(#glowB)"/></g><circle cx="100" cy="100" r="86" fill="none" stroke="#3DD62A" stroke-width="4.5" filter="url(#glowB)"/><circle cx="100" cy="100" r="86" fill="none" stroke="#B6FFA8" stroke-width="1.2" opacity=".8"/><g filter="url(#glowB)" fill="none" stroke="#3DD62A" stroke-linejoin="round"><rect x="29" y="66" width="34" height="64" rx="7" stroke-width="5" fill="#020302"/><rect x="36" y="75" width="20" height="44" rx="3" stroke-width="1.8"/><path d="M42 124.5h8" stroke-width="2.4" stroke-linecap="round"/></g><g filter="url(#glowB)"><path d="M67 64h17v50h18v16H67z" fill="#3DD62A"/></g><text x="87" y="99" font-family="Manrope, Arial Black, Arial, sans-serif" font-weight="800" font-size="27" fill="#3DD62A" filter="url(#glowB)">UCAS</text><text x="106" y="130" font-family="Manrope, Arial Black, Arial, sans-serif" font-weight="800" font-size="19" fill="#FFFFFF">CELL</text></svg></div>
+<h2 class="disp" style="margin: 0; font-size: clamp(48px, 7vw, 104px); color: #FFFFFF">Precisou?<br><span class="grad">Chama a gente.</span></h2>
+<a class="btn btn-main" href="https://wa.me/5561982877298" style="display: flex; align-items: center; gap: 10px; height: 60px; padding: 0 32px; border-radius: 999px; font-weight: 600; font-size: 16px">Falar no WhatsApp
+<svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></a>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between; padding-top: 28px; border-top: 1px solid rgba(255,255,255,.08); font-size: 14px; color: #8A958D">
+<span style="display: flex; align-items: center; gap: 12px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="44" height="44" style="display:block;flex:none" aria-label="Logo Lucas Cell" role="img"><defs><radialGradient id="bgF" cx="50%" cy="42%" r="60%"><stop offset="0" stop-color="#0E1A10"/><stop offset="1" stop-color="#050606"/></radialGradient><filter id="glowF" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><linearGradient id="swF" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3DD62A" stop-opacity="0"/><stop offset=".6" stop-color="#7CFF6B" stop-opacity=".9"/><stop offset="1" stop-color="#3DD62A" stop-opacity="0"/></linearGradient><clipPath id="clF"><circle cx="100" cy="100" r="86"/></clipPath></defs><circle cx="100" cy="100" r="97" fill="#1B1E1C"/><circle cx="100" cy="100" r="93" fill="url(#bgF)"/><g clip-path="url(#clF)" opacity=".9"><path d="M30 168 C 90 150, 140 120, 178 52" fill="none" stroke="url(#swF)" stroke-width="2.2" filter="url(#glowF)"/><path d="M44 178 C 100 160, 150 130, 186 74" fill="none" stroke="url(#swF)" stroke-width="1.2" opacity=".6"/><path d="M120 40 L 150 22" stroke="#7CFF6B" stroke-width="1.4" opacity=".7" filter="url(#glowF)"/></g><circle cx="100" cy="100" r="86" fill="none" stroke="#3DD62A" stroke-width="4.5" filter="url(#glowF)"/><circle cx="100" cy="100" r="86" fill="none" stroke="#B6FFA8" stroke-width="1.2" opacity=".8"/><g filter="url(#glowF)" fill="none" stroke="#3DD62A" stroke-linejoin="round"><rect x="29" y="66" width="34" height="64" rx="7" stroke-width="5" fill="#020302"/><rect x="36" y="75" width="20" height="44" rx="3" stroke-width="1.8"/><path d="M42 124.5h8" stroke-width="2.4" stroke-linecap="round"/></g><g filter="url(#glowF)"><path d="M67 64h17v50h18v16H67z" fill="#3DD62A"/></g><text x="87" y="99" font-family="Manrope, Arial Black, Arial, sans-serif" font-weight="800" font-size="27" fill="#3DD62A" filter="url(#glowF)">UCAS</text><text x="106" y="130" font-family="Manrope, Arial Black, Arial, sans-serif" font-weight="800" font-size="19" fill="#FFFFFF">CELL</text></svg>Lucas Cell · Assistência técnica, celulares e acessórios</span>
+<span>Rua da Milena Presentes, Qd. 27, Lt. 15 · Águas Lindas de Goiás – GO</span>
+<a href="https://www.instagram.com/lucasscell061_/" style="color: #FFFFFF">@lucasscell061_</a>
+</div>
+</div>
+</footer>
+
+</div>
+
+<script>
+class DCLogic{constructor(p){this.props=p||{};this.state={}}setState(s){Object.assign(this.state,s);renderAll()}}
+
+const WA = 'https://wa.me/5561982877298';
+const IMG_LOJA = 'img/loja.jpg';
+const IMG_FACHADA = 'img/fachada.jpg';
+const IMG_LOGO = 'favicon.svg';
+const PANELS = {
+  'Serviços': { tag: 'Assistência técnica', title: 'Reparo de iPhone e Android', desc: 'Atendemos os defeitos mais comuns e fazemos diagnóstico de qualquer problema.', bullets: ['Troca de tela, bateria e conector de carga', 'Câmera, lente e celular que caiu na água', 'Reparo de placa e diagnóstico técnico', 'Teste completo antes da entrega'], cta: 'Ver todos os serviços', href: '#assistencia', img: IMG_LOJA, fit: 'cover' },
+  'Orçamento': { tag: 'Orçamento rápido', title: 'Orçamento em 2 cliques', desc: 'Escolha o aparelho e o problema: a mensagem já vai pronta para o nosso WhatsApp.', bullets: ['Sem compromisso', 'Resposta pelo WhatsApp', 'Valor e prazo antes de fazer o serviço'], cta: 'Fazer meu orçamento', href: '#orcamento', img: IMG_LOJA, fit: 'cover' },
+  'Como funciona': { tag: 'Passo a passo', title: 'Simples e transparente', desc: 'Do primeiro contato até o celular pronto, você sabe tudo antes.', bullets: ['1. Fale com a gente pelo WhatsApp', '2. Traga o celular para avaliação', '3. Receba valor e prazo e decida', '4. Retire o celular testado'], cta: 'Ver como funciona', href: '#como-funciona', img: IMG_LOJA, fit: 'cover' },
+  'Onde estamos': { tag: 'Jardim Brasília', title: 'Passa aqui na loja', desc: 'Rua da Milena Presentes, Qd. 27, Lt. 15 · Águas Lindas de Goiás – GO', bullets: ['Segunda a sábado: 8h às 18h', 'Domingo: 8h30 às 13h', 'WhatsApp: (61) 98287-7298'], cta: 'Ver endereço e mapa', href: '#onde-estamos', img: IMG_FACHADA, fit: 'cover' }
+};
+const FAQS = [
+  { q: 'Vocês consertam iPhone e Android?', a: 'Sim. Atendemos iPhone e celulares Android de todas as marcas: tela, bateria, conector de carga, câmera, placa e aparelhos que molharam.' },
+  { q: 'Como faço para saber o valor do conserto?', a: 'Chame no WhatsApp com o modelo e o defeito, ou use o orçamento em 2 cliques aqui do site. Depois da avaliação na loja você recebe o valor e o prazo e decide se quer fazer o serviço.' },
+  { q: 'Quanto tempo demora o conserto?', a: 'Depende do defeito e da peça. O prazo é informado junto com o orçamento, antes de qualquer serviço.' },
+  { q: 'O conserto tem garantia?', a: 'Sim. Todo serviço tem garantia de [PRAZO DA GARANTIA] e o aparelho é testado antes da entrega.' },
+  { q: 'Meu celular caiu na água. O que eu faço?', a: 'Desligue o aparelho, não tente carregar e não coloque no arroz. Traga na loja o quanto antes para a limpeza da oxidação e a avaliação.' },
+  { q: 'Vocês vendem celulares e acessórios?', a: 'Sim. Temos celulares novos e seminovos, capas, películas, carregadores, cabos, fones e mais. Consulte os modelos disponíveis pelo WhatsApp.' }
+];
+const SERVICES = [
+  { title: 'Tela quebrada ou com defeito', signs: 'Vidro trincado, manchas, linhas coloridas, toque que não responde ou tela preta.', fix: 'troca do frontal (tela + touch) e teste completo do toque e da imagem.', tip: 'evite usar com o vidro solto: pode piorar o touch e machucar o dedo. Uma película segura até você trazer.', icon: 'M8.5 2h7A2.5 2.5 0 0 1 18 4.5v15a2.5 2.5 0 0 1-2.5 2.5h-7A2.5 2.5 0 0 1 6 19.5v-15A2.5 2.5 0 0 1 8.5 2zM10.5 6l2.5 3.5-2 2.5 2.5 3.5' },
+  { title: 'Bateria que não dura', signs: 'Descarrega rápido, desliga sozinho com carga, esquenta ou está estufada.', fix: 'avaliação da saúde da bateria e troca quando necessário.', tip: 'bateria estufada é risco. Pare de carregar e traga o aparelho o quanto antes.', icon: 'M5 7h12a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2zM21 11v2M7 10v4M11 10v4' },
+  { title: 'Não carrega', signs: 'Só carrega em certa posição, carregamento lento ou o cabo fica frouxo.', fix: 'limpeza ou troca do conector de carga e teste com carregador.', tip: 'muitas vezes é sujeira acumulada no conector, e uma limpeza já resolve sem trocar peça.', icon: 'M13 2L4.5 13.5H11L10 22l8.5-11.5H12z' },
+  { title: 'Câmera com defeito', signs: 'Foto embaçada, tela preta na câmera, foco que não ajusta ou lente trincada.', fix: 'troca do módulo da câmera ou do vidro da lente.', tip: 'se só o vidro da lente trincou, a troca é mais simples do que trocar o módulo inteiro.', icon: 'M4 8h3l2-3h6l2 3h3v11H4zM15.5 13a3.5 3.5 0 1 1-7 0a3.5 3.5 0 1 1 7 0z' },
+  { title: 'Caiu na água', signs: 'Não liga, som abafado, manchas na tela ou falhas depois de molhar.', fix: 'abertura, limpeza da oxidação e avaliação dos componentes.', tip: 'não coloque no arroz e não tente ligar nem carregar. Desligue e traga o quanto antes.', icon: 'M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z' },
+  { title: 'Placa e outros defeitos', signs: 'Não liga, reinicia sozinho, sem sinal, sem som ou microfone falhando.', fix: 'diagnóstico técnico da placa e dos componentes para achar a causa.', tip: 'antes de qualquer serviço fazemos o diagnóstico, para você saber a causa real do defeito.', icon: 'M8.5 7h7A1.5 1.5 0 0 1 17 8.5v7a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 7 15.5v-7A1.5 1.5 0 0 1 8.5 7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4' }
+];
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { device: null, problem: null, menu: null, open: null, faq: 0 }; }
+  renderVals() {
+    const on = { bg: '#3DD62A', fg: '#07080A', bd: '#3DD62A' };
+    const off = { bg: 'rgba(255,255,255,.04)', fg: '#E9EEEA', bd: 'rgba(255,255,255,.14)' };
+    const devs = ['iPhone', 'Android'];
+    const probs = ['Tela quebrada', 'Não carrega', 'Bateria acaba rápido', 'Câmera com defeito', 'Caiu na água', 'Outro problema'];
+    const { device, problem, menu, open, faq } = this.state;
+    const devices = devs.map((l) => ({ label: l, ...(device === l ? on : off), pick: () => this.setState({ device: l }) }));
+    const problems = probs.map((l) => ({ label: l, ...(problem === l ? on : off), pick: () => this.setState({ problem: l }) }));
+    let msg = 'Olá, Lucas Cell! Quero um orçamento.';
+    if (device || problem) msg = 'Olá, Lucas Cell! Tenho um ' + (device || 'celular') + (problem ? ' com o problema: ' + problem.toLowerCase() : '') + '. Pode me passar um orçamento?';
+    const waLink = WA + '?text=' + encodeURIComponent(msg);
+    const ctaText = device && problem ? 'Enviar: ' + device + ' · ' + problem : 'Conversar pelo WhatsApp';
+
+    const navItems = Object.keys(PANELS).map((l) => ({ label: l, bg: menu === l ? 'rgba(61,214,42,.14)' : 'transparent', fg: menu === l ? '#3DD62A' : '#9AA59D', rot: menu === l ? '180deg' : '0deg', pick: () => this.setState({ menu: menu === l ? null : l }) }));
+    const P = PANELS[menu] || PANELS['Serviços'];
+    const services = SERVICES.map((s, i) => {
+      const isOpen = open === i;
+      return { ...s, num: '0' + (i + 1), disp: isOpen ? 'flex' : 'none', rot: isOpen ? '45deg' : '0deg',
+        bd: isOpen ? 'rgba(61,214,42,.5)' : 'rgba(255,255,255,.08)', bg: isOpen ? 'rgba(61,214,42,.06)' : 'rgba(255,255,255,.035)',
+        pbd: isOpen ? '#3DD62A' : 'rgba(255,255,255,.14)', pbg: isOpen ? '#3DD62A' : 'transparent', pfg: isOpen ? '#07080A' : '#CFD7D1',
+        hint: isOpen ? 'Clique de novo para fechar' : 'Clique para ver dica e orçamento',
+        wa: WA + '?text=' + encodeURIComponent('Olá, Lucas Cell! Quero um orçamento para: ' + s.title.toLowerCase() + '.'),
+        toggle: () => this.setState({ open: isOpen ? null : i }) };
+    });
+    const faqs = FAQS.map((f, i) => { const o = faq === i; return { ...f, disp: o ? 'block' : 'none', rot: o ? '45deg' : '0deg', bd: o ? 'rgba(61,214,42,.45)' : 'rgba(255,255,255,.08)', bg: o ? 'rgba(61,214,42,.05)' : 'rgba(255,255,255,.035)', pbd: o ? '#3DD62A' : 'rgba(255,255,255,.14)', pbg: o ? '#3DD62A' : 'transparent', pfg: o ? '#07080A' : '#CFD7D1', toggle: () => this.setState({ faq: o ? null : i }) }; });
+    return { devices, problems, waLink, ctaText, navItems, services, faqs,
+      panelDisp: menu ? 'flex' : 'none', panelTag: P.tag, panelTitle: P.title, panelDesc: P.desc, panelBullets: P.bullets,
+      panelCta: P.cta, panelHref: P.href, panelImg: P.img, panelFit: P.fit, closePanel: () => this.setState({ menu: null }) };
+  }
+}
+
+const TPL={"nav": "\n<sc-for list=\"{{navItems}}\" as=\"n\" hint-placeholder-count=\"4\">\n<button class=\"navb\" type=\"button\" data-click=\"{{n.pick}}\" style=\"display: flex; align-items: center; gap: 6px; height: 40px; padding: 0 14px; border-radius: 999px; border: 0; background: {{n.bg}}; color: {{n.fg}}; font: 500 14px Inter, sans-serif; cursor: pointer\">{{n.label}}<svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" style=\"transition: transform .3s; transform: rotate({{n.rot}})\" aria-hidden=\"true\"><path d=\"M6 9l6 6 6-6\"></path></svg></button>\n</sc-for>\n", "panel": "\n<div class=\"glass pop\" style=\"display: {{panelDisp}}; position: absolute; left: 0; right: 0; top: 10px; border-radius: 28px; padding: 14px; background: rgba(12,14,13,.92); box-shadow: 0 40px 80px -20px rgba(0,0,0,.8); gap: 14px; flex-wrap: wrap\">\n<div style=\"flex: 1 1 360px; min-width: 0; padding: 22px 22px 18px; display: flex; flex-direction: column; gap: 14px; align-items: flex-start\">\n<div style=\"width: 100%; display: flex; justify-content: space-between; align-items: center\"><span class=\"eyebrow\"><span class=\"dot\"></span>{{panelTag}}</span><button type=\"button\" data-click=\"{{closePanel}}\" aria-label=\"Fechar\" style=\"width: 36px; height: 36px; border-radius: 50%; border: 1px solid rgba(255,255,255,.12); background: rgba(255,255,255,.04); color: #CFD7D1; cursor: pointer; font-size: 18px; line-height: 1\">×</button></div>\n<h3 class=\"disp\" style=\"margin: 0; font-size: 34px; color: #FFFFFF\">{{panelTitle}}</h3>\n<p style=\"margin: 0; font-size: 16px; line-height: 1.6; color: #9AA59D\">{{panelDesc}}</p>\n<div style=\"display: flex; flex-direction: column; gap: 8px; width: 100%\">\n<sc-for list=\"{{panelBullets}}\" as=\"b\" hint-placeholder-count=\"4\">\n<div style=\"display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 1.5; color: #CFD7D1\"><span style=\"flex: none; width: 20px; height: 20px; margin-top: 1px; border-radius: 50%; background: rgba(61,214,42,.15); color: #3DD62A; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700\">✓</span>{{b}}</div>\n</sc-for>\n</div>\n<a class=\"btn btn-main\" href=\"{{panelHref}}\" data-click=\"{{closePanel}}\" style=\"margin-top: 6px; display: flex; align-items: center; gap: 8px; height: 48px; padding: 0 22px; border-radius: 999px; font-weight: 600; font-size: 14px\">{{panelCta}}\n<svg class=\"arr\" width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" aria-hidden=\"true\"><path d=\"M7 17L17 7M8 7h9v9\"></path></svg></a>\n</div>\n<div style=\"flex: 1 1 340px; min-width: 0; min-height: 300px; border-radius: 20px; overflow: hidden; position: relative; background: #0B0D0C\">\n<img src=\"{{panelImg}}\" alt=\"\" style=\"position: absolute; inset: 0; width: 100%; height: 100%; object-fit: {{panelFit}}; display: block\">\n<div style=\"position: absolute; inset: 0; background: linear-gradient(180deg, transparent 60%, rgba(7,8,10,.6)); pointer-events: none\"></div>\n</div>\n</div>\n", "services": "\n<sc-for list=\"{{services}}\" as=\"s\" hint-placeholder-count=\"6\">\n<div class=\"card glass\" data-click=\"{{s.toggle}}\" style=\"position: relative; cursor: pointer; border-radius: 24px; padding: 30px; display: flex; flex-direction: column; gap: 16px; border-color: {{s.bd}}; background: {{s.bg}}\">\n<span style=\"position: absolute; top: -1px; left: 30px; width: 46px; height: 4px; border-radius: 0 0 6px 6px; background: #3DD62A; box-shadow: 0 0 14px rgba(61,214,42,.8)\"></span>\n<div style=\"display: flex; align-items: center; justify-content: space-between; padding-top: 10px\"><span class=\"ico\" style=\"width: 56px; height: 56px; border-radius: 18px; background: rgba(61,214,42,.12); color: #3DD62A; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(61,214,42,.25)\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"{{s.icon}}\"></path></svg></span><span style=\"display: flex; align-items: center; gap: 12px\"><span style=\"font-family: Manrope, sans-serif; font-size: 13px; color: #5E6A61; font-weight: 700\">{{s.num}}</span><span style=\"width: 34px; height: 34px; border-radius: 50%; border: 1px solid {{s.pbd}}; background: {{s.pbg}}; color: {{s.pfg}}; display: flex; align-items: center; justify-content: center; font-size: 20px; line-height: 1; transition: transform .35s cubic-bezier(.2,.8,.2,1), background .3s; transform: rotate({{s.rot}})\">+</span></span></div>\n<h3 style=\"margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 22px; letter-spacing: -0.02em; color: #FFFFFF\">{{s.title}}</h3>\n<p style=\"margin: 0; font-size: 15px; line-height: 1.6; color: #8A958D\">{{s.signs}}</p>\n<p style=\"margin: 0; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.07); font-size: 14px; line-height: 1.6; color: #CFD7D1\"><span style=\"color: #3DD62A; font-weight: 600\">Solução →</span> {{s.fix}}</p>\n<div class=\"pop\" style=\"display: {{s.disp}}; flex-direction: column; gap: 14px\">\n<div style=\"border-radius: 16px; padding: 16px 18px; background: rgba(61,214,42,.08); border: 1px solid rgba(61,214,42,.2); font-size: 14px; line-height: 1.6; color: #DDE5DF\"><strong style=\"color: #3DD62A\">Dica:</strong> {{s.tip}}</div>\n<a class=\"btn btn-main\" href=\"{{s.wa}}\" style=\"display: flex; align-items: center; justify-content: space-between; height: 50px; padding: 0 22px; border-radius: 999px; font-weight: 600; font-size: 14px\">Pedir orçamento deste serviço\n<svg class=\"arr\" width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" aria-hidden=\"true\"><path d=\"M7 17L17 7M8 7h9v9\"></path></svg></a>\n</div>\n<p style=\"margin: 0; font-size: 12px; color: #5E6A61\">{{s.hint}}</p>\n</div>\n</sc-for>\n", "orc": "\n<p style=\"margin: 0; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #8A958D; font-weight: 600\">1 · Seu celular</p>\n<div style=\"display: flex; flex-wrap: wrap; gap: 10px\">\n<sc-for list=\"{{devices}}\" as=\"d\" hint-placeholder-count=\"2\">\n<button class=\"chip\" type=\"button\" data-click=\"{{d.pick}}\" style=\"height: 46px; padding: 0 22px; border-radius: 999px; border: 1px solid {{d.bd}}; background: {{d.bg}}; color: {{d.fg}}; font: 600 15px Inter, sans-serif; cursor: pointer\">{{d.label}}</button>\n</sc-for>\n</div>\n<p style=\"margin: 6px 0 0; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #8A958D; font-weight: 600\">2 · O problema</p>\n<div style=\"display: flex; flex-wrap: wrap; gap: 10px\">\n<sc-for list=\"{{problems}}\" as=\"p\" hint-placeholder-count=\"6\">\n<button class=\"chip\" type=\"button\" data-click=\"{{p.pick}}\" style=\"height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid {{p.bd}}; background: {{p.bg}}; color: {{p.fg}}; font: 500 14px Inter, sans-serif; cursor: pointer\">{{p.label}}</button>\n</sc-for>\n</div>\n<a class=\"btn btn-main\" href=\"{{waLink}}\" style=\"margin-top: 10px; display: flex; align-items: center; justify-content: space-between; height: 58px; padding: 0 26px; border-radius: 999px; font-weight: 600; font-size: 15px\">{{ctaText}}\n<svg class=\"arr\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" aria-hidden=\"true\"><path d=\"M7 17L17 7M8 7h9v9\"></path></svg></a>\n", "faq": "\n<sc-for list=\"{{faqs}}\" as=\"f\" hint-placeholder-count=\"5\">\n<div class=\"faq glass\" data-click=\"{{f.toggle}}\" style=\"cursor: pointer; border-radius: 20px; padding: 22px 24px; border-color: {{f.bd}}; background: {{f.bg}}\">\n<div style=\"display: flex; align-items: center; justify-content: space-between; gap: 16px\"><p style=\"margin: 0; font-family: Manrope, sans-serif; font-weight: 700; font-size: 17px; color: #FFFFFF\">{{f.q}}</p><span style=\"flex: none; width: 32px; height: 32px; border-radius: 50%; border: 1px solid {{f.pbd}}; background: {{f.pbg}}; color: {{f.pfg}}; display: flex; align-items: center; justify-content: center; font-size: 18px; transition: transform .35s cubic-bezier(.2,.8,.2,1); transform: rotate({{f.rot}})\">+</span></div>\n<p class=\"pop\" style=\"display: {{f.disp}}; margin: 14px 0 0; font-size: 15px; line-height: 1.65; color: #9AA59D\">{{f.a}}</p>\n</div>\n</sc-for>\n"};
+const C=new Component({});let H={},hid=0;
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+function val(path,scope){return path.split('.').reduce((o,k)=>o==null?o:o[k],scope)}
+function fill(str,scope){return str.replace(/\{\{\s*([\w.]+)\s*\}\}/g,(m,p)=>{const v=val(p,scope);if(typeof v==='function'){const id='h'+(hid++);H[id]=v;return id}return v==null?'':esc(v)})}
+function tpl(str,scope){str=str.replace(/<sc-for list="\{\{(\w+)\}\}" as="(\w+)"[^>]*>([\s\S]*?)<\/sc-for>/g,(m,l,as,inner)=>(scope[l]||[]).map(it=>fill(inner,Object.assign({},scope,{[as]:it}))).join(''));return fill(str,scope)}
+function renderAll(){H={};hid=0;const v=C.renderVals();document.querySelectorAll('[data-region]').forEach(el=>{el.innerHTML=tpl(TPL[el.dataset.region],v)})}
+document.addEventListener('click',e=>{const el=e.target.closest('[data-click]');if(el&&H[el.dataset.click])H[el.dataset.click](e)});
+renderAll();
+</script>
+</body>
+</html>
